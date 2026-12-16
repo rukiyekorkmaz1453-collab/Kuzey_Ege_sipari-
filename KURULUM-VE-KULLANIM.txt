@@ -1,0 +1,21 @@
+KUZEY EGE AİLE ÇAY BAHÇESİ — SİPARİŞ & MASA SİSTEMİ
+=====================================================
+
+1. VARSAYILAN GİRİŞ BİLGİLERİ
+- Yönetici (Tüm Ekranlar): Kullanıcı Adı: yonetici  | Şifre: 1234
+- Garson (Masalar):        Kullanıcı Adı: garson    | Şifre: 1234
+- Mutfak (Sipariş Ekranı): Kullanıcı Adı: mutfak    | Şifre: 1234
+* Müşteriler masa karekodunu (#masa=1 ... #masa=20) okuttuğunda şifre sormadan doğrudan sipariş verir.
+
+2. İNTERNETTEN HER YERDEN KULLANIM (WI-FI ZORUNLULUĞU OLMADAN)
+Android telefonların mobil veri (4.5G/5G) üzerinden de bağlanabilmesi için bu klasörü ücretsiz bir bulut sunucusuna (örneğin Render.com) yükleyebilirsiniz:
+1. GitHub'da ücretsiz bir hesap açıp bu klasördeki dosyaları yükleyin.
+2. Render.com > "New +" > "Web Service" seçin ve GitHub deponuzu bağlayın.
+3. "render.yaml" dosyası otomatik tanınacaktır; "Deploy" butonuna basın.
+4. Size verilen https://kuzey-ege-siparis.onrender.com benzeri adresi hem mutfak bilgisayarından hem de garsonların Android telefonlarından açıp kullanıcı adı/şifre ile giriş yapın.
+5. "Karekodlar" sekmesi otomatik olarak bu yeni internet adresine göre 20 masa karekodu üretecektir.
+
+3. YEREL BİLGİSAYARDA BAŞLATMA (TEST / YEREL KULLANIM)
+- Windows: "BASLAT.bat" dosyasına çift tıklayın.
+- Mac/Linux: "./baslat.sh" çalıştırın.
+- Tarayıcıdan http://localhost:3000 adresini açın.
